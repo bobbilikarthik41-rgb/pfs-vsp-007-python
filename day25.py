@@ -4,7 +4,7 @@ Email Automation using Python -->Set up Gmail App Password (2-Step Verfctn ON
 
 We will be using SMTP Library (Simple Mail Transfer Protocol)
 '''
-import smtplib
+import smtplib  #Simple Mail Transfer Protocol
 #Now we need to connect to the server ->Gmail
 server = smtplib.SMTP("smtp.gmail.com",587)
 print(server)
