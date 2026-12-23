@@ -35,5 +35,5 @@ def speak(text):
     except sr.requestError as e:
         print("Request Failed")
     return data
-listen() #
+listen()
     
