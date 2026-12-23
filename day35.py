@@ -162,3 +162,5 @@ print(d.fproperty)
 print(d.kproperty)
 d.kid_property()
 d.father_property()
+
+# Inheritance and Super Method
